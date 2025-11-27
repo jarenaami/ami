@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Information and Announcement System</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container hero">
+        <p class="badge muted">School Information & Announcement System</p>
+        <h1>San Jacinto National High School</h1>
+        <p>Official hub for announcements, news, events, directory, and forms.</p>
+      </div>
+      <nav>
+        <div class="container">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#announcements">Announcements</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#directory">Directory</a></li>
+            <li><a href="#downloads">Downloads</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container" id="home">
+      <section class="card">
+        <h2>Welcome!</h2>
+        <p>
+          All school updates, stories, events, and documents are centralized in this single,
+          easy-to-access website. Visit anytime so students, teachers, and parents never miss
+          important reminders again.
+        </p>
+      </section>
+
+      <section id="announcements">
+        <h2>Announcements</h2>
+        <p>Urgent and general advisories for the school community.</p>
+        <div class="list"></div>
+      </section>
+
+      <section id="news">
+        <h2>School News</h2>
+        <p>Highlights from recent activities, competitions, and campus events.</p>
+        <div class="list"></div>
+      </section>
+
+      <section id="events">
+        <h2>Events Calendar</h2>
+        <p>Mark your calendar with upcoming programs, exams, and deadlines.</p>
+        <div class="list"></div>
+      </section>
+
+      <section id="directory">
+        <h2>Teacher & Staff Directory</h2>
+        <p>Know who to contact by role and department.</p>
+        <div class="grid grid-3"></div>
+      </section>
+
+      <section id="downloads">
+        <h2>Downloadable Forms & Documents</h2>
+        <p>Frequently used school forms and memos.</p>
+        <div class="downloads"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        © <span id="year"></span> School Information and Announcement System. Built with plain HTML,
+        CSS, and JavaScript.
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
